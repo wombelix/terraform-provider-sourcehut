@@ -10,7 +10,7 @@ on:
 
 jobs:
   mirror:
-    uses: wombelix/build-helper-scripts/.github/workflows/mirror.yml@main
+    uses: wombelix/build-helper-scripts/.github/workflows/mirror.yml@6374cc7e05ddc4781d993c3bb0fb84b40030c76f # v0.1.0
     permissions:
       id-token: write
       contents: read
