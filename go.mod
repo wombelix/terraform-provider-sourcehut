@@ -2,7 +2,7 @@ module github.com/wombelix/terraform-provider-sourcehut
 
 go 1.24.0
 
-toolchain go1.24.9
+toolchain go1.27.5
 
 require (
 	git.sr.ht/~emersion/gqlclient v0.0.0-20250318184027-d4a003529bba
