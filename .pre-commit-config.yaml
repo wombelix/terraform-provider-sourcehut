@@ -17,20 +17,20 @@ repos:
         -   id: check-json
         -   id: check-added-large-files
   -   repo: https://github.com/DavidAnson/markdownlint-cli2
-      rev: v0.23.2
+      rev: v0.25.0
       hooks:
         -   id: markdownlint-cli2-docker
             exclude: CHANGELOG.md|^docs/
   -   repo: https://github.com/fsfe/reuse-tool
-      rev: v6.2.0
+      rev: v6.3.0
       hooks:
         -   id: reuse
   -   repo: https://github.com/commitizen-tools/commitizen
-      rev: v4.18.1
+      rev: v4.21.3
       hooks:
         -   id: commitizen
   - repo: https://github.com/gitleaks/gitleaks
-    rev: v8.30.0
+    rev: v8.30.1
     hooks:
       - id: gitleaks
   # Project specific
@@ -42,7 +42,7 @@ repos:
   #    - id: tofu_tflint
   # Golang
   -   repo: https://github.com/golangci/golangci-lint
-      rev: v2.13.2
+      rev: v2.16.0
       hooks:
       -   id: golangci-lint
       -   id: golangci-lint-fmt
